@@ -1,2 +1,2 @@
-age =24
-print(age)
+age =30
+print(f"{age}old")
